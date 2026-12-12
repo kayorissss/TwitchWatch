@@ -1,0 +1,5 @@
+node_modules/
+dist/
+dist-win/
+*.log
+.DS_Store
