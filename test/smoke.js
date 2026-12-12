@@ -17,7 +17,7 @@ async function testLoopback() {
   assert.strictEqual(u.pathname, '/oauth2/authorize');
   assert.strictEqual(u.searchParams.get('response_type'), 'code');
   assert.strictEqual(u.searchParams.get('client_id'), 'testclientid');
-  assert.strictEqual(u.searchParams.get('redirect_uri'), 'http://127.0.0.1:8765/callback');
+  assert.strictEqual(u.searchParams.get('redirect_uri'), 'http://localhost:8765/callback');
   assert.strictEqual(u.searchParams.get('scope'), 'user:read:email channel:read:subscriptions');
   assert.strictEqual(u.searchParams.get('state'), state);
   assert.strictEqual(u.searchParams.get('code_challenge_method'), 'S256');

@@ -6,7 +6,7 @@ const http = require('http');
 // exactly once in the Twitch developer console (dev.twitch.tv/console/apps).
 // The path and port must match this constant.
 const REDIRECT_PORT = 8765;
-const REDIRECT_URI = `http://127.0.0.1:${REDIRECT_PORT}/callback`;
+const REDIRECT_URI = `http://localhost:${REDIRECT_PORT}/callback`;
 const AUTH_URL = 'https://id.twitch.tv/oauth2/authorize';
 const TOKEN_URL = 'https://id.twitch.tv/oauth2/token';
 
